@@ -1,0 +1,114 @@
+[
+  {
+    "id": "00000000001",
+    "productId": "0000000001",
+    "vendorItemId": "00000000001",
+    "date": "2026-01-12",
+    "name": "[샘플] 스테인리스 텀블러, 화이트, 500ml, 1개",
+    "seller": "쿠팡(주)",
+    "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/250x250ex/image/sample-1.png",
+    "survey": [
+      [
+        "2",
+        "크기는 어떤가요?",
+        [
+          [
+            "4",
+            "생각보다 커요"
+          ],
+          [
+            "5",
+            "딱 맞아요"
+          ],
+          [
+            "6",
+            "생각보다 작아요"
+          ]
+        ]
+      ]
+    ],
+    "sum": "51bb55741386d735"
+  },
+  {
+    "id": "00000000002",
+    "productId": "0000000002",
+    "vendorItemId": "00000000002",
+    "date": "2026-01-10",
+    "name": "[샘플] 정전기 청소포, 30매, 2개",
+    "seller": "샘플상점",
+    "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/250x250ex/image/sample-2.png",
+    "survey": [
+      [
+        "1",
+        "청소가 잘되나요?",
+        [
+          [
+            "1",
+            "아주 잘돼요"
+          ],
+          [
+            "2",
+            "보통이에요"
+          ],
+          [
+            "3",
+            "기대에 못 미쳐요"
+          ]
+        ]
+      ]
+    ],
+    "sum": "f1a48ec4f5c66d6e"
+  },
+  {
+    "id": "00000000003",
+    "productId": "0000000003",
+    "vendorItemId": "00000000003",
+    "date": "2026-01-08",
+    "name": "[샘플] 실내용 슬리퍼, 그레이, 1켤레",
+    "seller": "샘플상점",
+    "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/250x250ex/image/sample-3.png",
+    "survey": [],
+    "sum": "a7dd4f263428d109"
+  },
+  {
+    "id": "00000000004",
+    "productId": "0000000004",
+    "vendorItemId": "00000000004",
+    "date": "2026-01-05",
+    "name": "[샘플] 탁상용 선풍기, 무선, 1개",
+    "seller": "쿠팡(주)",
+    "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/250x250ex/image/sample-4.png",
+    "survey": [
+      [
+        "2",
+        "크기는 어떤가요?",
+        [
+          [
+            "4",
+            "생각보다 커요"
+          ],
+          [
+            "5",
+            "딱 맞아요"
+          ],
+          [
+            "6",
+            "생각보다 작아요"
+          ]
+        ]
+      ]
+    ],
+    "sum": "48e1fe8c4105697b"
+  },
+  {
+    "id": "00000000005",
+    "productId": "0000000005",
+    "vendorItemId": "00000000005",
+    "date": "2026-01-03",
+    "name": "[샘플] 접착 메모지, 100매, 3개",
+    "seller": "쿠팡(주)",
+    "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/250x250ex/image/sample-5.png",
+    "survey": [],
+    "sum": "43f6b442419d7575"
+  }
+]

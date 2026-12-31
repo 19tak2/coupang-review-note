@@ -1,0 +1,162 @@
+{
+  "review_items": [
+    {
+      "id": "00000000001",
+      "productId": "0000000001",
+      "name": "[샘플] 스테인리스 텀블러, 화이트, 500ml, 1개",
+      "date": "2026-01-12",
+      "delivery": "배송 완료",
+      "vendorItemId": "00000000001",
+      "seller": "쿠팡(주)",
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/250x250ex/image/sample-1.png",
+      "questions": [
+        "2"
+      ]
+    },
+    {
+      "id": "00000000002",
+      "productId": "0000000002",
+      "name": "[샘플] 정전기 청소포, 30매, 2개",
+      "date": "2026-01-10",
+      "delivery": "배송 완료",
+      "vendorItemId": "00000000002",
+      "seller": "샘플상점",
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/250x250ex/image/sample-2.png",
+      "questions": [
+        "1"
+      ]
+    },
+    {
+      "id": "00000000003",
+      "productId": "0000000003",
+      "name": "[샘플] 실내용 슬리퍼, 그레이, 1켤레",
+      "date": "2026-01-08",
+      "delivery": "배송 완료",
+      "vendorItemId": "00000000003",
+      "seller": "샘플상점",
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/250x250ex/image/sample-3.png",
+      "questions": []
+    },
+    {
+      "id": "00000000004",
+      "productId": "0000000004",
+      "name": "[샘플] 탁상용 선풍기, 무선, 1개",
+      "date": "2026-01-05",
+      "delivery": "배송 완료",
+      "vendorItemId": "00000000004",
+      "seller": "쿠팡(주)",
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/250x250ex/image/sample-4.png",
+      "questions": [
+        "2"
+      ]
+    },
+    {
+      "id": "00000000005",
+      "productId": "0000000005",
+      "name": "[샘플] 접착 메모지, 100매, 3개",
+      "date": "2026-01-03",
+      "delivery": "배송 완료",
+      "vendorItemId": "00000000005",
+      "seller": "쿠팡(주)",
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/250x250ex/image/sample-5.png",
+      "questions": []
+    }
+  ],
+  "survey_questions": {
+    "1": {
+      "question": "청소가 잘되나요?",
+      "answers": [
+        {
+          "id": "1",
+          "text": "아주 잘돼요"
+        },
+        {
+          "id": "2",
+          "text": "보통이에요"
+        },
+        {
+          "id": "3",
+          "text": "기대에 못 미쳐요"
+        }
+      ]
+    },
+    "2": {
+      "question": "크기는 어떤가요?",
+      "answers": [
+        {
+          "id": "4",
+          "text": "생각보다 커요"
+        },
+        {
+          "id": "5",
+          "text": "딱 맞아요"
+        },
+        {
+          "id": "6",
+          "text": "생각보다 작아요"
+        }
+      ]
+    }
+  },
+  "review_item_00000000001": {
+    "rating": 4,
+    "sellerRating": "up",
+    "survey": {
+      "2": "5"
+    },
+    "memo": "매일 들고 출근함. 회사에서 찬물 마시려고 삼. 아침에 넣은 얼음이 오후까지 남아있음. 입구 넓어서 설거지 편함. 가방에 눕혀 넣으면 조금 샘",
+    "photos": [
+      "1798696775946-4a22dc96.jpg"
+    ],
+    "headline": "얼음이 오후까지 남아 있어요",
+    "comment": "❤️ 출근할 때 매일 들고 다녀요 ❤️\n회사에서 찬물을 마시려고 샀어요.\n\n√ 마음에 든 점\n✅ 아침에 넣은 얼음이 오후까지 남아 있어요\n✅ 입구가 넓어서 설거지하기 편해요\n\n√ 아쉬운 점\n※ 가방에 눕혀 넣으면 물이 조금 새요\n\n√ 이런 분들께 추천해요\n✅ 책상에 두고 찬물을 자주 드시는 분",
+    "approved": true,
+    "done": false
+  },
+  "review_item_00000000002": {
+    "rating": 5,
+    "sellerRating": null,
+    "survey": {
+      "1": "1"
+    },
+    "memo": "아침마다 한 장씩 씀. 머리카락 먼지 잘 붙음. 이른 시간이라 청소기 못 돌릴 때 좋음. 밀대에 끼워서 거실 밀고 뒤집어서 방까지",
+    "photos": [],
+    "headline": "머리카락이 잘 붙어요",
+    "comment": "❤️ 아침마다 한 장씩 쓰고 있어요 ❤️\n\n√ 마음에 든 점\n✅ 머리카락과 먼지가 잘 붙어요\n✅ 청소기를 돌리기 이른 시간에도 쓸 수 있어요\n\n√ 저는 이렇게 써요\n1️⃣ 밀대에 끼워 거실부터 밀어요\n2️⃣ 뒤집어서 방까지 마저 닦아요",
+    "approved": false,
+    "done": false
+  },
+  "review_item_00000000003": {
+    "rating": 4,
+    "sellerRating": null,
+    "survey": {},
+    "memo": "집에서 하루종일 신음. 바닥 푹신해서 오래 서있어도 편함. 소리 거의 안남. 처음 며칠은 냄새 났음",
+    "photos": [],
+    "headline": "",
+    "comment": "",
+    "approved": false,
+    "done": false
+  },
+  "review_item_00000000004": {
+    "rating": 5,
+    "sellerRating": "up",
+    "survey": {},
+    "memo": "책상에 두고 씀. 선 없어서 자리 옮기기 편함. 제일 약한 바람은 조용함",
+    "photos": [],
+    "headline": "선 없이 책상에 두기 좋아요",
+    "comment": "❤️ 책상 위에 두고 쓰는 선풍기 ❤️\n\n√ 마음에 든 점\n✅ 선이 없어서 자리를 옮기기 편해요\n✅ 제일 약한 바람은 조용해요",
+    "approved": true,
+    "done": true
+  },
+  "review_item_00000000005": {
+    "rating": null,
+    "sellerRating": null,
+    "survey": {},
+    "memo": "",
+    "photos": [],
+    "headline": "",
+    "comment": "",
+    "approved": false,
+    "done": false
+  }
+}
